@@ -1,5 +1,7 @@
 ## 🧠 DevSecOps Micro-Project: The 15-Minute Automated Code Scanner
 
+[optimized for ADHD/Dyslexia]
+
 [ Step 1: Copy Code ] ──► [ Step 2: Paste Scanner ] ──► [ Step 3: See Flaws ]
 
 ## 🎯 What are you building?
