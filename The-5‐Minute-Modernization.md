@@ -38,5 +38,3 @@ When you feel like returning in a few days, let me know if you want to:
 * See how to securely pass that database password we talked about using GitHub Secrets.
 * Explore how to make these pipeline logs even easier to read for dyslexia.
 
-
-[1] [[https://medium.com](https://medium.com/@spearous/fix-vulnerabilities-in-linux-docker-image-and-best-practice-on-dockerfile-3525fb2fb782)](https://medium.com/@spearous/fix-vulnerabilities-in-linux-docker-image-and-best-practice-on-dockerfile-3525fb2fb782)
