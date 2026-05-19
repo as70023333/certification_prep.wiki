@@ -91,6 +91,6 @@ You have just successfully deployed a functional Static Application Security Tes
 
 
 Next micro-step --> We can look at how to
-* Add a container vulnerability scanner (Trivy)[text](url) to this exact same pipeline
+* Add a container vulnerability scanner [(Trivy)](https://github.com/as70023333/certification_prep/wiki/The-10%E2%80%90Minute-Sabotage-Plan) to this exact same pipeline
 * How to fix one of the code flaws to make the pipeline turn green!
 
