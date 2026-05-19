@@ -1,4 +1,3 @@
-## Purpose:  
 This step-by-step tutorial will guide you through building your very first Automated Code Scanner (## DevSecOps Pipeline).
 To keep this completely neurodivergent-friendly and avoid burnout, this project requires zero cloud configuration, zero cost, and zero complex environment setup. We will use GitHub's free browser interface and a pre-made vulnerable codebase.
 ------------------------------
@@ -89,5 +88,9 @@ Do not panic! In DevSecOps, a Red X means your scanner successfully intercepted 
 
 ## 🛑 _**Stop and Celebrate (Enforcing the Burnout Rule)**_
 You have just successfully deployed a functional Static Application Security Testing (SAST) pipeline. Your 20-minute timer is up. Step away from the computer, grab a glass of water, and let your brain process the win.
-When you are ready to take the next micro-step in a day or two, let me know. We can look at how to add a container vulnerability scanner (Trivy) to this exact same pipeline, or how to fix one of the code flaws to make the pipeline turn green!
+
+
+Next micro-step --> We can look at how to
+* Add a container vulnerability scanner (Trivy)[text](url) to this exact same pipeline
+* How to fix one of the code flaws to make the pipeline turn green!
 
