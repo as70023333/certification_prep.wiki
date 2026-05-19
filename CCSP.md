@@ -51,7 +51,7 @@
 → [Study Guide](#) | 📊 Progress: 0%
 ```
 
-### 🏗️ DOMAIN 3: Cloud Platform & Infrastructure Security (17%)
+### 🏗️ [DOMAIN 3: Cloud Platform & Infrastructure Security](https://github.com/as70023333/certification_prep/wiki/CCSP-Domain-3:-Cloud-Platform-&-Infrastructure-Security) (17%)
 ```
 🎯 Focus: Secure the cloud foundation (compute, network, storage)
 📚 Key Topics:
