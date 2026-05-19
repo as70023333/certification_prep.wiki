@@ -37,7 +37,7 @@
 → [Study Guide](#) | 📊 Progress: 0%
 ```
 
-### 🔐 DOMAIN 2: Cloud Data Security (20%) ⭐ *Largest Domain*
+### 🔐 [DOMAIN 2: Cloud Data Security](https://github.com/as70023333/certification_prep/wiki/CCSP-Domain-2:-Cloud-Data-Security) (20%) ⭐ *Largest Domain*
 ```
 🎯 Focus: Protect data throughout its lifecycle
 📚 Key Topics:
