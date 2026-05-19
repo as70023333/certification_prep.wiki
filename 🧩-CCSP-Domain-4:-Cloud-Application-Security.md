@@ -1,4 +1,4 @@
-# 🧩 CCSP Domain 4: Cloud Application Security
+
 ## ADHD/Dyslexia-Friendly Master Outline (Revised for Readability)
 
 > 🎯 **Focus**: Build, test, and deploy secure cloud applications — chunked for your brain  
