@@ -30,7 +30,7 @@ Now we need to tell our automated guard rails to look at this container and scan
    2. Click the Pencil Icon (✏️) to edit it.
    3. Replace the entire file with this updated blueprint that includes Trivy:
 
-name: DevSecOps-Scanner
+`name: DevSecOps-Scanner
 on: [push]
 jobs:
   security-scan:
@@ -50,7 +50,7 @@ jobs:
           image-ref: 'ubuntu:14.04'
           format: 'table'
           exit-code: '1' # This forces the pipeline to FAIL if bugs are found!
-          severity: 'CRITICAL,HIGH'
+          severity: 'CRITICAL,HIGH'`
 
 ------------------------------
 ## 🛠️ Step 3: Enjoy the Beautiful Chaos 💥
