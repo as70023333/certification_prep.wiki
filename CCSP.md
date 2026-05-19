@@ -65,7 +65,7 @@
 → [Study Guide](#) | 📊 Progress: 0%
 ```
 
-### 🧩 DOMAIN 4: Cloud Application Security (17%) ✅ *IN PROGRESS*
+### 🧩 DOMAIN 4: Cloud Application Security (17%) ✅
 ```
 🎯 Focus: Build & run secure cloud apps
 📚 Key Topics:
