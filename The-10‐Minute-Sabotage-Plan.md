@@ -15,10 +15,9 @@ We need to create a text file that tells the cloud to build a dangerously outdat
    3. In the filename box, type exactly: Dockerfile
    4. Paste this incredibly insecure, broken configuration inside the editor:
 
-# Pulling an ancient, insecure operating system from 2014FROM ubuntu:14.04
-# Run an update but don't patch anythingRUN apt-get update
-# Put a flag here just for funCMD ["echo", "This container is a security nightmare!"]
-
+`# Pulling an ancient, insecure operating system from 2014 FROM ubuntu:14.04
+# Run an update but don't patch anything RUN apt-get update
+# Put a flag here just for funCMD ["echo", "This container is a security nightmare!"]`
 
    1. Click the green Commit changes... button, then click Commit changes to save it.
 
