@@ -26,6 +26,7 @@ Instead of writing an application from scratch (which triggers ADHD executive dy
    4. Leave the default settings as they are and click Create Fork.
 
 ✨ Dopamine Hit: You now have a complete codebase living in your account to experiment on, with zero lines of code written.
+
 ------------------------------
 
 ## 🛠️ Step 2: Create the Automation Pipeline (The Engine)
@@ -37,6 +38,7 @@ GitHub Actions allows you to automate tasks using simple configuration files. We
    4. Delete everything inside that text editor.
 
 ------------------------------
+
 ## 🛠️ Step 3: Insert the Scanner Guardrails (The Code)
 Copy and paste the exact text block below into that GitHub browser text editor.
 Note for Dyslexia: Do not worry about spacing or indentation here; this template is pre-formatted and ready to run.
@@ -78,6 +80,7 @@ Now, let's turn the machine on.
 
 Watch the console text stream in. Within 60 seconds, the yellow circle will turn into a Red X.
 Do not panic! In DevSecOps, a Red X means your scanner successfully intercepted real vulnerabilities before they could make it to production.
+
 ------------------------------
 ## 🛠️ Step 5: Read the Findings (The Learning Phase)
 
