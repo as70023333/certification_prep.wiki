@@ -22,7 +22,7 @@
 
 ## 🗺️ All 6 Domains: Quick Navigation
 
-### 🔷 DOMAIN 1: Cloud Concepts, Architecture & Design (19%)
+### 🔷 [DOMAIN 1: Cloud Concepts, Architecture & Design](https://github.com/as70023333/certification_prep/wiki/CCSP-Domain-1:-Cloud-Concepts,-Architecture-&-Design)(19%)
 ```
 🎯 Focus: Understand cloud models, design secure architectures
 📚 Key Topics:
