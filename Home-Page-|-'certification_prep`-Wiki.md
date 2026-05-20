@@ -1,4 +1,3 @@
-# 🏠 Home Page | 'certification_prep` Wiki
 
 ### 🧠 ADHD/Dyslexia-Friendly • Multi-Certification Hub
 
