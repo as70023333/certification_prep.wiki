@@ -29,7 +29,7 @@
 
 | Certification | 🎯 Focus | 📊 Progress | 🔗 Start Here |
 |--------------|----------|-------------|--------------|
-| **CCSP** ☁️ | Cloud Security | 🟡 In Progress | [CCSP Home](CCSP-Home) |
+| **CCSP** ☁️ | Cloud Security | 🟡 In Progress | [CCSP Home](https://github.com/as70023333/certification_prep/wiki/CCSP) |
 | **CISSP** 🔐 | Security Management | ⚪ Planned | [CISSP Home](CISSP-Home) |
 | **Security+** 🛡️ | Foundational Security | ⚪ Planned | [Sec+ Home](Security-Plus) |
 | **AWS/Azure/GCP** 🌐 | Cloud Platforms | ⚪ Planned | [Cloud Certs](Cloud-Certs) |
