@@ -65,14 +65,14 @@
 → [Study Guide](#) | 📊 Progress: 0%
 ```
 
-### 🧩 DOMAIN 4: Cloud Application Security (17%) ✅
+### 🧩 DOMAIN 4: Cloud Application Security (17%) 
 ```
 🎯 Focus: Build & run secure cloud apps
 📚 Key Topics:
    • Secure SDLC & DevSecOps
    • App testing (SAST/DAST/IAST)
    • WAF, API gateways, CASB
-   • IAM: SSO, MFA, federation, secrets mgmt ✅
+   • IAM: SSO, MFA, federation, secrets mgmt 
 🧠 Memory Aid: "A.D.A.P.T. CLOUD" *(see Domain 4 hub)*
 → [Study Hub](#) | 📊 Progress: 22% (2/9 modules)
 ```
