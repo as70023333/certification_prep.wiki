@@ -159,11 +159,5 @@
 [ ] Design principles differentiated
 [ ] 20 practice questions @ 80%+
 
+💙 *Your brain learns differently. Progress is not linear. One checkbox at a time.*
 
-
----
-
-## 🔗 Next Steps
-- [ ] [Domain 1 Quiz](Domain-1-Quiz) ← Test your knowledge
-- [ ] [Domain 2 Cheat Sheet](Domain-2-Cheat-Sheet) ← Next highest weight!
-- [ ] [Back to Main Nav](Home)
