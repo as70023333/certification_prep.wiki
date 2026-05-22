@@ -52,3 +52,17 @@
 3. ⚠️ "Incremental backup = fastest restore" → ✅ **FALSE** (Full backup restores fastest)
 4. ⚠️ "Provider patches guest OS" → ✅ **FALSE** (YOU do in IaaS/PaaS)
 5. ⚠️ "Forensics = easy in cloud" → ✅ **FALSE** (Limited physical access)
+
+
+---
+
+## 🚨 Incident Response Lifecycle (NIST)
+
+```mermaid
+graph LR
+    A[1. Preparation<br/>Plans, Tools, Training] --> B[2. Detection & Analysis]
+    B --> C[3. Containment<br/>Isolate & Stop Spread]
+    C --> D[4. Eradication<br/>Remove Threat]
+    D --> E[5. Recovery<br/>Restore Systems]
+    E --> F[6. Lessons Learned<br/>Post-Mortem]
+    F -.-> A
