@@ -1,4 +1,4 @@
-
+# 🔷 Domain 5: Cloud Security Operations
 ### *~15% of Exam • IR, Logging & DR*
 
 > 💡 **Mnemonic**: **O.P.S.** → Observe, Protect, Respond  
@@ -24,3 +24,5 @@ graph LR
     D --> E[5. Recovery<br/>Restore Systems]
     E --> F[6. Lessons Learned<br/>Post-Mortem]
     F -.-> A
+
+💡 Exam Tip: Forensics in cloud is HARD (no physical access). Plan BEFORE the incident!
