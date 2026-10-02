@@ -3,13 +3,13 @@ This step-by-step tutorial will guide you through building your very first Autom
 To keep this completely neurodivergent-friendly and avoid burnout, this project requires zero cloud configuration, zero cost, and zero complex environment setup. We will use GitHub's free browser interface and a pre-made vulnerable codebase.
 
 ------------------------------
-## 🚀 The 20-Minute DevSecOps Micro-Project: Building a GitHub Security Scanner## 
+## The 20-Minute DevSecOps Micro-Project: Building a GitHub Security Scanner## 
 
-## 🎯 The Goal
+## The Goal
 To build an automated security gate that instantly scans application code for critical vulnerabilities (like hardcoded passwords or injection flaws) every time a developer changes the code.
 
 
-## 🧰 Prerequisites
+## Prereq
 
 * A free GitHub account
 * A web browser (Chrome, Firefox, Safari, etc.)
@@ -25,11 +25,11 @@ Instead of writing an application from scratch (which triggers ADHD executive dy
    3. In the top-right corner of the page, click the Fork button.
    4. Leave the default settings as they are and click Create Fork.
 
-✨ Dopamine Hit: You now have a complete codebase living in your account to experiment on, with zero lines of code written.
+Dopamine Hit: You now have a complete codebase living in your account to experiment on, with zero lines of code written.
 
 ------------------------------
 
-## 🛠️ Step 2: Create the Automation Pipeline (The Engine)
+## Step 2: Create the Automation Pipeline (The Engine)
 GitHub Actions allows you to automate tasks using simple configuration files. We are going to build a pipeline using Semgrep, a lightning-fast, highly visual open-source static analysis (SAST) tool.
 
    1. Inside your newly forked repository on GitHub, click on the Actions tab at the top of the page.
@@ -39,7 +39,7 @@ GitHub Actions allows you to automate tasks using simple configuration files. We
 
 ------------------------------
 
-## 🛠️ Step 3: Insert the Scanner Guardrails (The Code)
+## Step 3: Insert the Scanner Guardrails (The Code)
 Copy and paste the exact text block below into that GitHub browser text editor.
 Note for Dyslexia: Do not worry about spacing or indentation here; this template is pre-formatted and ready to run.
 
@@ -69,7 +69,7 @@ jobs:
 
 ------------------------------
 
-## 🛠️ Step 4: Deploy and Watch it Work (The Reward)
+## Step 4: Deploy and Watch it Work (The Reward)
 Now, let's turn the machine on.
 
    1. In the top right corner of the editor, click the green Commit changes... button.
@@ -82,7 +82,7 @@ Watch the console text stream in. Within 60 seconds, the yellow circle will turn
 Do not panic! In DevSecOps, a Red X means your scanner successfully intercepted real vulnerabilities before they could make it to production.
 
 ------------------------------
-## 🛠️ Step 5: Read the Findings (The Learning Phase)
+## Step 5: Read the Findings (The Learning Phase)
 
    1. Scroll down the console log window and click the little drop-down arrow next to "Run Semgrep Security Scan".
    2. You will see a highly visual list of security flaws found in the codebase.
