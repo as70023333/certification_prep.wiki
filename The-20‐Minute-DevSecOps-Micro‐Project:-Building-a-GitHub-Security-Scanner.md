@@ -1,6 +1,6 @@
 
 This step-by-step tutorial will guide you through building your very first Automated Code Scanner (## DevSecOps Pipeline).
-To keep this completely neurodivergent-friendly and avoid burnout, this project requires zero cloud configuration, zero cost, and zero complex environment setup. We will use GitHub's free browser interface and a pre-made vulnerable codebase.
+To keep this completely neurodivergent-friendly and avoid burnout, this project requires zero cloud configuration, ZERO cost, and EASY environment setup. I will use GitHub's free browser interface and a pre-made vulnerable codebase. 
 
 ------------------------------
 ## The 20-Minute DevSecOps Micro-Project: Building a GitHub Security Scanner## 
@@ -26,6 +26,7 @@ Instead of writing an application from scratch (which triggers ADHD executive dy
    4. Leave the default settings as they are and click Create Fork.
 
 Dopamine Hit: You now have a complete codebase living in your account to experiment on, with zero lines of code written.
+Never stop learning..
 
 ------------------------------
 
